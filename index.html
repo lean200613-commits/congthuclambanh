@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Recipe - Công thức làm bánh</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Thanh điều hướng -->
+    <nav class="navbar">
+        <div class="logo">Sweet Recipe</div>
+
+        <ul>
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#recipes">Công thức</a></li>
+            <li><a href="#about">Giới thiệu</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Trang chủ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sweet Recipe</h1>
+            <p>Khám phá những công thức làm bánh ngọt đơn giản và thơm ngon.</p>
+            <a href="#recipes" class="hero-button">Khám phá ngay</a>
+        </div>
+    </section>
+
+    <!-- Danh sách công thức -->
+    <section id="recipes" class="recipes">
+        <h2>Công thức làm bánh</h2>
+        <p class="section-description">
+            Cùng học cách làm những món bánh ngọt hấp dẫn tại nhà.
+        </p>
+
+        <div id="recipeList" class="recipe-list"></div>
+    </section>
+
+    <!-- Chi tiết công thức -->
+    <div id="recipeModal" class="recipe-modal">
+        <div class="recipe-detail">
+
+            <span class="close" onclick="closeRecipe()">&times;</span>
+
+            <img id="detailImage" src="" alt="Hình ảnh món bánh">
+
+            <div class="detail-content">
+                <h2 id="detailName"></h2>
+                <p id="detailDescription"></p>
+
+                <h3>Nguyên liệu</h3>
+                <ul id="detailIngredients"></ul>
+
+                <h3>Cách làm</h3>
+                <ol id="detailSteps"></ol>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Giới thiệu -->
+    <section id="about" class="about">
+        <h2>Về Sweet Recipe</h2>
+        <p>
+            Sweet Recipe là website chia sẻ những công thức làm bánh ngọt
+            đơn giản, dễ thực hiện và phù hợp với mọi người.
+            Chúng tôi mong muốn giúp bạn tự tay làm ra những chiếc bánh
+            thơm ngon để thưởng thức cùng gia đình và bạn bè.
+        </p>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="contact" class="contact">
+        <h2>Liên hệ với chúng tôi</h2>
+        <p>Email: sweetrecipe@gmail.com</p>
+        <p>Số điện thoại: 0123 456 789</p>
+        <p>Địa chỉ: Thành phố Hồ Chí Minh</p>
+    </section>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>© 2026 Sweet Recipe. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
