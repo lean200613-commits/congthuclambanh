@@ -8,74 +8,93 @@
 </head>
 <body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">Sweet Recipe</a>
+<header class="navbar">
+    <a href="index.html" class="logo">Sweet Recipe</a>
 
-        <nav>
-            <a href="#home">Trang chủ</a>
-            <a href="#recipes">Công thức</a>
-            <a href="#about">Giới thiệu</a>
-            <a href="#contact">Liên hệ</a>
-        </nav>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="#recipes">Công thức</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
 
-        <div id="navAccount" class="nav-account">
-            <a href="login.html">Đăng nhập</a>
-            <a href="register.html" class="register-btn">Đăng ký</a>
-        </div>
-    </header>
+    <div id="navAccount" class="nav-account"></div>
+</header>
 
-    <section class="hero" id="home">
-        <div>
-            <h1>Welcome to Sweet Recipe</h1>
-            <p>Khám phá những công thức làm bánh thơm ngon và đơn giản.</p>
-            <a href="#recipes" class="main-btn">Khám phá ngay</a>
-        </div>
-    </section>
+<!-- PHẦN GIỚI THIỆU -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Sweet Recipe</h1>
 
-    <section class="recipes-section" id="recipes">
-        <h2>Công thức làm bánh</h2>
-        <p class="section-description">
-            Cùng Sweet Recipe khám phá 5 món bánh hấp dẫn nhé!
-        </p>
-
-        <div id="recipeList" class="recipe-list"></div>
-    </section>
-
-    <section class="about" id="about">
-        <h2>Về Sweet Recipe</h2>
         <p>
-            Sweet Recipe là nơi chia sẻ những công thức làm bánh
-            dễ thực hiện, giúp bạn tự tay tạo nên những món bánh
-            thơm ngon ngay tại nhà.
+            Khám phá thế giới bánh ngọt và học cách
+            làm những chiếc bánh thơm ngon tại nhà.
         </p>
-    </section>
 
-    <section class="contact" id="contact">
-        <h2>Liên hệ với chúng tôi</h2>
-        <p>Email: sweetrecipe@gmail.com</p>
-    </section>
-
-    <footer>
-        <p>© 2026 Sweet Recipe. All rights reserved.</p>
-    </footer>
-
-    <!-- Khu vực hiển thị chi tiết công thức -->
-    <div id="recipeModal" class="modal">
-        <div class="modal-content">
-            <button id="closeModal" class="close-btn">×</button>
-            <img id="detailImage" src="" alt="Hình món bánh">
-            <h2 id="detailName"></h2>
-            <p id="detailDescription"></p>
-
-            <h3>Nguyên liệu</h3>
-            <ul id="detailIngredients"></ul>
-
-            <h3>Cách thực hiện</h3>
-            <ol id="detailSteps"></ol>
-        </div>
+        <a href="#recipes" class="main-btn">
+            Khám phá công thức
+        </a>
     </div>
+</section>
 
-    <script src="index.js"></script>
-    <script src="auth.js"></script>
+<!-- KHU VỰC THÀNH VIÊN -->
+<section id="memberArea" class="member-area" hidden>
+    <h2 id="memberGreeting"></h2>
+
+    <p>
+        Chào mừng bạn đến với không gian làm bánh riêng
+        của Sweet Recipe!
+    </p>
+
+    <div class="member-links">
+        <a href="saved.html">♥ Công thức yêu thích của tôi</a>
+    </div>
+</section>
+
+<!-- DANH SÁCH CÔNG THỨC -->
+<section class="recipes" id="recipes">
+
+    <h2>Our Recipes</h2>
+
+    <p class="section-desc">
+        Khám phá những công thức bánh thơm ngon và dễ thực hiện.
+    </p>
+
+    <div id="recipeList" class="recipe-list"></div>
+
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        Sweet Recipe là website chia sẻ các công thức làm bánh
+        dành cho những người yêu thích nấu nướng.
+        Chúng tôi mong muốn mang đến những hướng dẫn đơn giản,
+        dễ hiểu để mọi người có thể tự tay làm ra những chiếc bánh
+        thơm ngon ngay tại nhà.
+    </p>
+
+</section>
+
+<!-- LIÊN HỆ -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: sweetrecipe@gmail.com</p>
+    <p>Facebook: Sweet Recipe</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Sweet Recipe. All rights reserved.</p>
+</footer>
+
+<script src="auth.js"></script>
+<script src="index.js"></script>
+
 </body>
 </html>

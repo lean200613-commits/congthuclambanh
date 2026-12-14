@@ -1,4 +1,3 @@
-/* CÀI ĐẶT CHUNG */
 * {
     margin: 0;
     padding: 0;
@@ -9,13 +8,15 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* NỀN TRANG ĐĂNG NHẬP VÀ ĐĂNG KÝ */
+/* BACKGROUND */
 .auth-body {
     min-height: 100vh;
+
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 30px;
+
+    padding: 25px;
 
     background:
         linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
@@ -24,24 +25,26 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
 }
 
-/* KHUNG FORM */
+/* FORM */
 .auth-container {
     width: 430px;
     max-width: 100%;
-    background-color: #fff;
+
+    background: white;
     padding: 40px;
+
     border-radius: 15px;
+
+    text-align: center;
 
     box-shadow: 0 8px 30px rgba(0,0,0,0.25);
 
-    text-align: center;
     animation: appear 0.5s ease;
 }
 
-/* HIỆU ỨNG HIỆN FORM */
+/* ANIMATION */
 @keyframes appear {
     from {
         opacity: 0;
@@ -57,42 +60,45 @@ body {
 /* LOGO */
 .auth-logo {
     display: block;
+
     color: #d93650;
     font-size: 30px;
     font-weight: bold;
+
     text-decoration: none;
     margin-bottom: 25px;
 }
 
-/* TIÊU ĐỀ */
+/* TITLE */
 .auth-container h2 {
     font-size: 27px;
     color: #333;
     margin-bottom: 12px;
 }
 
-/* DÒNG GIỚI THIỆU */
-.auth-container > p {
-    color: #888;
-    font-size: 14px;
-    margin-bottom: 20px;
+.auth-container p {
+    color: #777;
+    margin: 12px 0;
     line-height: 1.5;
 }
 
-/* NHÃN */
+/* LABEL */
 .auth-container label {
     display: block;
+
     text-align: left;
     font-size: 14px;
     font-weight: bold;
+
     color: #444;
     margin: 16px 0 8px;
 }
 
-/* Ô NHẬP THÔNG TIN */
+/* INPUT */
 .auth-container input {
     width: 100%;
     padding: 13px;
+
     font-size: 15px;
 
     border: 1px solid #ddd;
@@ -107,13 +113,14 @@ body {
     box-shadow: 0 0 6px rgba(217,54,80,0.2);
 }
 
-/* NÚT ĐĂNG NHẬP VÀ ĐĂNG KÝ */
+/* BUTTON */
 .auth-container button {
     width: 100%;
     padding: 14px;
-    margin-top: 20px;
 
-    background-color: #d93650;
+    margin: 20px 0;
+
+    background: #d93650;
     color: white;
 
     border: none;
@@ -127,11 +134,11 @@ body {
 }
 
 .auth-container button:hover {
-    background-color: #a91f36;
+    background: #a91f36;
     transform: translateY(-2px);
 }
 
-/* LINK ĐĂNG NHẬP VÀ ĐĂNG KÝ */
+/* LINKS */
 .auth-container a {
     color: #d93650;
     text-decoration: none;
@@ -142,24 +149,20 @@ body {
     text-decoration: underline;
 }
 
-/* THÔNG BÁO LỖI */
+/* MESSAGE */
 .message {
-    color: #d93650;
+    color: #d93650 !important;
     font-size: 13px;
-    margin-top: 12px;
     text-align: left;
+    margin-top: 12px;
 }
 
-/* QUAY VỀ TRANG CHỦ */
+/* BACK HOME */
 .auth-container .back-home {
     display: inline-block;
-    margin-top: 18px;
-    font-size: 14px;
+    margin-top: 15px;
     color: #777;
-}
-
-.auth-container .back-home:hover {
-    color: #d93650;
+    font-size: 14px;
 }
 
 /* RESPONSIVE */
@@ -170,9 +173,5 @@ body {
 
     .auth-container h2 {
         font-size: 23px;
-    }
-
-    .auth-logo {
-        font-size: 26px;
     }
 }

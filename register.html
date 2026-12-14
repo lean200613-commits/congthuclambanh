@@ -8,36 +8,74 @@
 </head>
 <body class="auth-body">
 
-    <div class="auth-container">
-        <a href="index.html" class="auth-logo">Sweet Recipe</a>
-        <h2>Tạo tài khoản</h2>
-        <p>Tham gia cùng Sweet Recipe nhé!</p>
+<div class="auth-container">
 
-        <form id="registerForm">
-            <label>Họ và tên</label>
-            <input type="text" id="registerName" placeholder="Nhập họ tên" required>
+    <a href="index.html" class="auth-logo">
+        Sweet Recipe
+    </a>
 
-            <label>Email</label>
-            <input type="email" id="registerEmail" placeholder="Nhập email" required>
+    <h2>Tạo tài khoản</h2>
 
-            <label>Mật khẩu</label>
-            <input type="password" id="registerPassword" placeholder="Ít nhất 6 ký tự" required>
+    <p>Tham gia cộng đồng Sweet Recipe nhé!</p>
 
-            <label>Xác nhận mật khẩu</label>
-            <input type="password" id="confirmPassword" placeholder="Nhập lại mật khẩu" required>
+    <form id="registerForm">
 
-            <p id="registerMessage" class="message"></p>
+        <label>Họ và tên</label>
 
-            <button type="submit">Đăng ký</button>
-        </form>
+        <input
+            type="text"
+            id="registerName"
+            placeholder="Nhập họ tên"
+            required
+        >
 
-        <p>Đã có tài khoản?
-            <a href="login.html">Đăng nhập</a>
-        </p>
+        <label>Email</label>
 
-        <a href="index.html" class="back-home">Quay về trang chủ</a>
-    </div>
+        <input
+            type="email"
+            id="registerEmail"
+            placeholder="Nhập email"
+            required
+        >
 
-    <script src="auth.js"></script>
+        <label>Mật khẩu</label>
+
+        <input
+            type="password"
+            id="registerPassword"
+            placeholder="Ít nhất 6 ký tự"
+            required
+        >
+
+        <label>Nhập lại mật khẩu</label>
+
+        <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Xác nhận mật khẩu"
+            required
+        >
+
+        <p id="registerMessage" class="message"></p>
+
+        <button type="submit">
+            Đăng ký
+        </button>
+
+    </form>
+
+    <p>
+        Đã có tài khoản?
+        <a href="login.html">Đăng nhập</a>
+    </p>
+
+    <a href="index.html" class="back-home">
+        Quay về trang chủ
+    </a>
+
+</div>
+
+<script src="auth.js"></script>
+
 </body>
 </html>
